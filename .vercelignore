@@ -1,0 +1,5 @@
+.env
+.env.local
+.env.*.local
+AGENTS.md
+pnpm-workspace.yaml

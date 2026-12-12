@@ -10,6 +10,8 @@ Versi dan lisensi dicatat dari hasil `npm install` aktual (lihat `package-lock.j
 | `react` | 19.3.1 | MIT |
 | `react-dom` | 19.3.1 | MIT |
 | `leaflet` | 1.9.4 | BSD-2-Clause |
+| `@fontsource/dm-sans` | 5.3.1 | PERLU CEK |
+| `@fontsource/newsreader` | 5.3.1 | PERLU CEK |
 
 ## Dependensi pengembangan
 

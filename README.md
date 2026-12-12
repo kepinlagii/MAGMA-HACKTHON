@@ -19,6 +19,18 @@ npm run dev                  # http://localhost:3000
 
 Selama kredensial resmi belum turun, biarkan `MAGMA_USE_MOCK=true`.
 
+Package manager yang dipakai saat ini: **pnpm** (`npx pnpm@latest install`, `npx pnpm@latest dev`).
+Repo masih menyimpan `package-lock.json` dari npm — konflik lockfile perlu diputuskan sebelum commit.
+
+Endpoint BFF (semua server-only, kredensial tidak pernah dikirim ke frontend):
+
+| Method | Path | Fungsi |
+|---|---|---|
+| `GET` | `/api/volcanoes/nearby?lat=&lng=&limit=` | Gunung terdekat + jarak lurus |
+| `GET` | `/api/volcanoes/[id]` | Detail + VAR asli/ringkasan deterministik |
+| `GET` | `/api/glossary` | Glosarium (belum terverifikasi) |
+| `GET` | `/api/notifications/ven?simulate=true` | Notifikasi VEN / simulasi |
+
 ## Environment variable (server-only)
 
 | Variabel | Fungsi |

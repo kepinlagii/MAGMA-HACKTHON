@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "term": "Kolom abu",
+    "definition": "Gumpalan abu yang naik dari puncak saat letusan.",
+    "verified": false
+  },
+  {
+    "term": "Amplitudo",
+    "definition": "Besar getaran yang terekam alat seismometer.",
+    "verified": false
+  },
+  {
+    "term": "Gempa vulkanik",
+    "definition": "Gempa yang bersumber dari aktivitas di dalam gunung api.",
+    "verified": false
+  },
+  {
+    "term": "VAR",
+    "definition": "Laporan Aktivitas Gunung Api dari pos pengamatan.",
+    "verified": false
+  }
+]

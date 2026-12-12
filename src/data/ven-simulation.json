@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "1ab9e0cb-575f-490c-b082-2aa1954d4554",
+    "code": "SMR",
+    "name": "Semeru",
+    "localDateTime": "2026-12-05 12:39:00",
+    "timeZone": "WIB",
+    "level": 3,
+    "levelLabel": "Level III (Siaga)",
+    "recommendation": "Rekomendasi\n1. Tidak melakukan aktivitas apapun di sektor tenggara di sepanjang Besuk Kobokan, sejauh 13 km dari puncak (pusat erupsi). Di luar jarak tersebut, masyarakat tidak melakukan aktivitas pada jarak 500 meter dari tepi sungai (sempadan sungai) di sepanjang Besuk Kobokan karena berpotensi terlanda perluasan awan panas hingga jarak 17 km dari puncak dan aliran lahar.\n2. Tidak beraktivitas dalam radius 5 Km dari kawah/puncak Gunung Api Semeru karena rawan terhadap bahaya lontaran batu (pijar).\n3. Mewaspadai potensi awan panas, guguran lava, dan lahar di sepanjang aliran sungai/lembah yang berhulu di puncak Gunung Api Semeru, terutama sepanjang Besuk Kobokan, Besuk Bang, Besuk Kembar, dan Besuk Sat serta potensi lahar pada sungai-sungai kecil yang merupakan anak sungai dari Besuk Kobokan.",
+    "label": "Simulasi (Data Riwayat Resmi)"
+  }
+]

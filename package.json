@@ -11,6 +11,8 @@
     "test:watch": "vitest"
   },
   "dependencies": {
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
     "leaflet": "^1.9.4",
     "next": "^16.5.1",
     "react": "^19.3.1",

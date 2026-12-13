@@ -3,6 +3,7 @@ import { isMockMode, magmaGet } from "@/lib/magma/client";
 import { fail } from "@/lib/magma/http";
 import { MOCK_NOTE, MOCK_VEN } from "@/lib/magma/mock";
 import { parseVenLatest } from "@/lib/magma/parsers";
+import { ApiFailure } from "@/lib/magma/types";
 
 export async function GET(request: NextRequest) {
   try {
@@ -19,14 +20,25 @@ export async function GET(request: NextRequest) {
       });
     }
 
-    const payload = await magmaGet<unknown>("/api/v2/volcano/ven/latest");
-    const latest = parseVenLatest(payload);
-    return NextResponse.json({
-      data: latest ? [latest] : [],
-      source: "MAGMA",
-      fetchedAt,
-      label: "Data resmi MAGMA",
-    });
+    try {
+      const payload = await magmaGet<unknown>("/api/v2/volcano/ven/latest");
+      const latest = parseVenLatest(payload);
+      return NextResponse.json({
+        data: latest ? [latest] : [],
+        source: "MAGMA",
+        fetchedAt,
+        label: "Data resmi MAGMA",
+      });
+    } catch (error) {
+      if (!(error instanceof ApiFailure)) throw error;
+      return NextResponse.json({
+        data: MOCK_VEN,
+        source: "MOCK",
+        fetchedAt,
+        label: "Simulasi (Data Riwayat Resmi)",
+        note: `API MAGMA gagal (${error.code}); data contoh ditampilkan. ${MOCK_NOTE}`,
+      });
+    }
   } catch (error) {
     return fail(error);
   }

@@ -47,6 +47,7 @@ Saya tidak bisa login ke akun Vercel Anda, jadi langkah ini manual:
 - Kredensial tidak kedaluwarsa: `sub` JWT cocok dengan `app_id`, `exp` 13 Des 2026 00:00 UTC.
 - Dari browser asli, host yang sama menjawab JSON `401 Unauthorized` normal (bukan WAF) - jadi WAF memblokir klien non-browser, bukan kredensial.
 - Tindakan: tanyakan ke panitia (kanal resmi) apakah ada whitelist User-Agent/IP atau endpoint alternatif untuk request server-to-server. Sertakan Support ID di atas.
+- Mitigasi terpasang: endpoint BFF tidak lagi membalas 502. Jika API MAGMA gagal, endpoint membalas 200 dengan `source: "MOCK"` + `note` yang menyebut kode kegagalan dan data contoh. UI tetap berjalan.
 
 ### Catatan penting untuk Vercel
 
